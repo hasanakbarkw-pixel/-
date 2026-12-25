@@ -170,7 +170,7 @@ function wireSlots(){var d=document.getElementById('c-day'),t=document.getElemen
   function fill(){var x=s.filter(function(z){return z.iso===d.value})[0];t.innerHTML=x.free.map(function(h){return '<option>'+HL[h]+'</option>'}).join('')}
   d.addEventListener('change',fill);fill();}
 var PHONE='96597778404';
-var LEAD_ENDPOINT='https://script.google.com/macros/s/AKfycbxG6mAksgEP4FuLT4XWnVXFQmawTkuiFelQq80wLIvQBrSf1u024XZNYU9ZQfeSpuCN/exec'; /* ضع هنا رابط Google Apps Script لحفظ بيانات العملاء في Google Sheet */
+var LEAD_ENDPOINT='https://script.google.com/macros/s/AKfycbyxXx0SaaiX1QO9aF9ScasSqoC5fHZre3y3RTfntPX3exAil4GZ06N1oE0fnxnsf3lV/exec'; /* ضع هنا رابط Google Apps Script لحفظ بيانات العملاء في Google Sheet */
 /* LIVE_SLOTS */if(LEAD_ENDPOINT)fetch(LEAD_ENDPOINT).then(function(r){return r.json()}).then(function(j){if(j&&j.busy){BUSY={};j.busy.forEach(function(x){BUSY[x]=1});BUSY_UNTIL=j.until;}}).catch(function(){});
 var BOOKS={wafra:{name:'فن إدارة الكاش',price:25},azma:{name:'إنقاذ البزنس بالأزمات',price:25},both:{name:'الكتابين معاً',price:35}};
 var SRC=''; try{SRC=new URLSearchParams(location.search).get('src')||'';}catch(e){}
