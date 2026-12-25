@@ -174,7 +174,7 @@ var LEAD_ENDPOINT='https://script.google.com/macros/s/AKfycbyxXx0SaaiX1QO9aF9Sca
 /* LIVE_SLOTS */if(LEAD_ENDPOINT)fetch(LEAD_ENDPOINT).then(function(r){return r.json()}).then(function(j){if(j&&j.busy){BUSY={};j.busy.forEach(function(x){BUSY[x]=1});BUSY_UNTIL=j.until;}}).catch(function(){});
 var BOOKS={wafra:{name:'فن إدارة الكاش',price:25},azma:{name:'إنقاذ البزنس بالأزمات',price:25},both:{name:'الكتابين معاً',price:35}};
 var SRC=''; try{SRC=new URLSearchParams(location.search).get('src')||'';}catch(e){}
-var SRC_L={ig:'انستغرام',tiktok:'تيك توك',linkedin:'لينكدإن',bio:'رابط البايو',yt:'يوتيوب',x:'إكس',book1:'كتاب فن إدارة الكاش',book2:'كتاب إنقاذ البزنس'};
+var SRC_L={wa:'واتساب',ig:'انستغرام',tiktok:'تيك توك',linkedin:'لينكدإن',bio:'رابط البايو',yt:'يوتيوب',x:'إكس',book1:'كتاب فن إدارة الكاش',book2:'كتاب إنقاذ البزنس'};
 var srcLabel=SRC?(SRC_L[SRC]||SRC):'';
 var LOSS={cash_low:'تأجيل رواتب وموردين، وبيع بخسارة عشان توفر سيولة.',no_breakeven:'تبيع وأنت ما تعرف إذا قاعد تربح أو تخسر فعلاً.',bad_pricing:'كل بيعة تاخذ من هامشك بدون ما تحس.',weak_sales:'دخل يعتمد على الحظ، وأي توقف بالتوصيات يوقفه.',no_retention:'تصرف على جلب عميل جديد أكثر مما تكسب من القديم.',weak_product:'تنافس بالسعر فقط وتخسر هامشك.',owner_dependent:'أي غياب منك يوقف البزنس.',no_strategy:'جهد متفرق ما يتراكم لنتيجة.'};
 Object.keys(SOLUTIONS).forEach(function(k){SOLUTIONS[k].key=k;});
