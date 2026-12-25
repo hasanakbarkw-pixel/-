@@ -254,7 +254,7 @@ footer b { color: #fff; }
 .hero .photo img{transition:transform .2s}
 @media (max-width:860px){.books-grid3d{grid-template-columns:1fr;gap:44px}}
 @media (prefers-reduced-motion:reduce){.rv,.hero h1 .w,.steps .step,.bar,.drop,.tilt{opacity:1!important;transform:none!important;filter:none!important;animation:none!important;stroke-dashoffset:0!important}}
-.inside{width:100%;text-align:right;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px 18px}
+[hidden]{display:none!important}.inside{width:100%;text-align:right;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px 18px}
 .inside h4{color:var(--gold-lt);font-family:var(--f-display);margin-bottom:6px}
 .inside ul{list-style:none;display:grid;gap:4px;margin-bottom:10px}
 .inside li{color:var(--on-navy);font-size:.98rem;line-height:1.6;padding-right:18px;position:relative}
@@ -314,6 +314,12 @@ footer b { color: #fff; }
 .fcard .fx{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;font-size:1.05rem;margin-bottom:10px}
 .fcard .fx b{color:var(--gold-lt)}
 .fcard p{color:#CBD2F2;font-size:.95rem;margin:0}
+.inside{margin-top:34px}.inside h4{margin-bottom:12px}.pvs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pv{all:unset;cursor:zoom-in;display:block;min-width:0}.pv img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.28)}.pv span{display:block;margin-top:10px;font-size:14px;font-weight:600;text-align:center}.pv:focus-visible img{outline:3px solid #F2B544;outline-offset:3px}
+@media(max-width:860px){.pvs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px}.pv{flex:0 0 72%;scroll-snap-align:center}}
+.how{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.how li{display:flex;gap:12px;align-items:center;min-width:0}.how b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#F2B544;color:#10183f}
+@media(max-width:860px){.how{grid-template-columns:1fr}}
+.zoom{position:fixed;inset:0;z-index:99;background:rgba(8,12,34,.93);overflow:auto;padding:60px 12px 24px}.zoom img{display:block;margin:auto;width:min(100%,820px);height:auto;border-radius:6px}.zoom button{position:fixed;top:12px;left:12px;font:inherit;font-weight:700;padding:9px 18px;border:0;border-radius:99px;background:#fff;color:#10183f;cursor:pointer}
 .chap{margin:18px 0}
 .chap summary{cursor:pointer;font-weight:700;padding:8px 0}
 .chap ol{padding-right:22px;margin-top:6px;display:grid;gap:4px}
@@ -475,6 +481,7 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
         <div class="buy"><div class="mini3d"><div class="mini w"><div class="b3 "><div class="fr wafra-c"></div><div class="bk wafra-c"></div><div class="sp wafra-c"><span>فن إدارة الكاش</span></div><div class="pgs"></div></div></div></div><div class="price">25 <small>د.ك</small></div><a class="btn btn-navy" data-wa="أبي أشتري كتاب «فن إدارة الكاش» (الكتاب الأول) بـ 25 د.ك، وأرسل لي رابط الدفع. أبي الكتاب PDF بعد الدفع" href="https://wa.me/96597778404">اشتر فن إدارة الكاش</a></div>
       </div>
     </div>
+    <div class="wrap"><div class="inside rv"><h4>شوف من داخل الكتاب</h4><div class="pvs"><button type="button" class="pv" data-z="img/in-w1.jpg"><img src="img/in-w1.jpg" loading="lazy" width="827" height="1170" alt="رزنامة كاش شهر كامل"><span>رزنامة كاش شهر كامل</span></button><button type="button" class="pv" data-z="img/in-w2.jpg"><img src="img/in-w2.jpg" loading="lazy" width="827" height="1170" alt="نقطة التعادل محسوبة بالدينار"><span>نقطة التعادل محسوبة بالدينار</span></button><button type="button" class="pv" data-z="img/in-w3.jpg"><img src="img/in-w3.jpg" loading="lazy" width="827" height="1170" alt="تحويل الثابت إلى متغير"><span>تحويل الثابت إلى متغير</span></button></div></div></div>
   </div>
 
   <!-- AZMA -->
@@ -484,7 +491,7 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
       <h3 class="rv" style="--d:1">الأزمة ما تنتظر.</h3>
       <div class="giant rv" style="--d:2"><div><b data-count="48">48</b><span>ساعة تعرف فيها وضعك الحقيقي</span></div><div><b data-count="30">30</b><span>يوم، خطة أول شهر جاهزة</span></div></div>
       <ol class="path rv">
-        <li><b>0 - 48 ساعة</b><span>تشخيص الأزمة</span></li>
+        <li><b>0 - 48 ساعة</b><span>مستوى الأزمة وسببها</span></li>
         <li><b>أول 30 يوم</b><span>الإجراءات الحرجة</span></li>
         <li><b>التفاوض</b><span>مع الموردين والبنك والفريق</span></li>
         <li><b>القرارات الصعبة</b><span>تسريح، إغلاق جزئي، بيع أصول</span></li>
@@ -498,10 +505,11 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
         <div>
           <blockquote class="rv">القائد في الأزمة ما يتوتر وما يتعاطف.</blockquote>
           <ul class="plist g"><li>تقرر بالأرقام مو بالتوتر</li><li>تتفاوض وأنت صادق وقوي</li><li>تحمي الكاش قبل أي شي ثاني</li></ul>
-          <details class="chap"><summary>المحتوى: 6 فصول</summary><ol><li>القائد في الأزمة: عقلية لا عاطفة</li><li>تشخيص الأزمة في 48 ساعة</li><li>أول 30 يوم: الإجراءات الحرجة</li><li>التفاوض في الأزمة</li><li>القرارات الصعبة</li><li>ما بعد الأزمة: تبني الحصن</li></ol></details>
+          <details class="chap"><summary>المحتوى: 6 فصول</summary><ol><li>أهم مهارات القائد في الأزمات</li><li>مستوى الأزمة وسببها</li><li>أول 30 يوم: الإجراءات الحرجة</li><li>التفاوض في الأزمة</li><li>القرارات الصعبة</li><li>ما بعد الأزمة: تبني الحصن</li></ol></details>
           <div class="buy"><div class="mini3d"><div class="mini a"><div class="b3 m"><div class="fr azma-c"></div><div class="bk azma-c"></div><div class="sp azma-c"><span>إنقاذ البزنس بالأزمات</span></div><div class="pgs"></div></div></div></div><div class="price">25 <small>د.ك</small></div><a class="btn btn-gold" data-wa="أبي أشتري كتاب «إنقاذ البزنس بالأزمات» (الكتاب الثاني) بـ 25 د.ك، وأرسل لي رابط الدفع. أبي الكتاب PDF بعد الدفع" href="https://wa.me/96597778404">اشتر إنقاذ البزنس بالأزمات</a></div>
         </div>
       </div>
+      <div class="inside rv"><h4>شوف من داخل الكتاب</h4><div class="pvs"><button type="button" class="pv" data-z="img/in-a1.jpg"><img src="img/in-a1.jpg" loading="lazy" width="827" height="1170" alt="معدل حرق الكاش والعمر الافتراضي"><span>معدل حرق الكاش والعمر الافتراضي</span></button><button type="button" class="pv" data-z="img/in-a2.jpg"><img src="img/in-a2.jpg" loading="lazy" width="827" height="1170" alt="علامات ترفع الخطورة والزحف"><span>علامات ترفع الخطورة والزحف</span></button><button type="button" class="pv" data-z="img/in-a3.jpg"><img src="img/in-a3.jpg" loading="lazy" width="827" height="1170" alt="شنو تسوي بكل سيناريو"><span>شنو تسوي بكل سيناريو</span></button></div></div>
     </div>
   </div>
 
@@ -511,7 +519,7 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
       <div class="bundle-act"><div><span class="big">35 د.ك</span><span class="was">50 د.ك</span></div>
       <a class="btn btn-gold" data-wa="أبي الكتابين معاً («فن إدارة الكاش» و«إنقاذ البزنس بالأزمات») بـ 35 د.ك، وأرسل لي رابط الدفع. أبي الكتابين PDF بعد الدفع" href="https://wa.me/96597778404">اشتر الكتابين</a></div>
     </div>
-    <p class="note rv" style="text-align:center">اضغط اشتر، يوصلك رابط الدفع، وبعد تأكيد الدفع يوصلك الكتاب PDF.</p>
+    <ol class="how rv"><li><b>1</b><span>اضغط اشتر، وينفتح لك واتساب برسالة جاهزة</span></li><li><b>2</b><span>يوصلك رابط الدفع وتدفع</span></li><li><b>3</b><span>توصلك نسختك PDF مرخّصة باسمك على واتساب</span></li></ol>
   </div>
 </section>
 
@@ -761,5 +769,7 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
   });
 })();
 </script>
+<div class="zoom" id="zoom" role="dialog" aria-label="صفحة من الكتاب" hidden><button type="button">إغلاق</button><img alt=""></div>
+<script>(function(){var z=document.getElementById('zoom'),im=z.querySelector('img'),l;function c(){z.hidden=true;document.body.style.overflow='';if(l)l.focus()}document.querySelectorAll('.pv').forEach(function(b){b.onclick=function(){l=b;im.src=b.dataset.z;im.alt=b.textContent;z.hidden=false;document.body.style.overflow='hidden';z.querySelector('button').focus()}});z.onclick=c;addEventListener('keydown',function(e){if(e.key==='Escape'&&!z.hidden)c()})})()</script>
 </body>
 </html>
