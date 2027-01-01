@@ -365,6 +365,16 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
 .b3 .fr.wafra-c{background:url(img/book-1.jpg) center/100% 100%}.b3 .fr.azma-c{background:url(img/book-2.jpg) center/100% 100%}
 .b3 .sp span{font-size:calc(var(--t)*.4)}
 .wafra-c{background:linear-gradient(155deg,#1A2670,#0C1238)}.azma-c{background:linear-gradient(155deg,#D8291C,#A81C12)}
+.mplan{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:30px 0 34px;padding:0;border-top:3px solid var(--gold)}
+.mplan li{padding:18px 0 0 22px;min-width:0}.mplan span{font-weight:700;font-size:.88rem;color:var(--muted)}.mplan h3{font-size:1.25rem;margin:2px 0 6px}.mplan p{color:var(--muted)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.mgrid>div{min-width:0}.mgrid p{margin-bottom:18px}.mh{font-size:1.1rem;margin-bottom:4px}
+.mw-h{display:flex;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:2px solid var(--border)}.mw-h span{font-size:.82rem;color:var(--muted)}
+.mw-r{display:grid;grid-template-columns:88px 1fr auto;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--border)}.mw-r:last-child{border:0}.mw-r p{margin:0;font-weight:600;min-width:0}.mw-r em{font-style:normal;font-size:.82rem;color:var(--muted)}
+.mw-r>span{font-size:.8rem;font-weight:700;text-align:center;border-radius:6px;padding:4px 6px}.w1{background:#1E2B7A;color:#fff}.w2{background:#F0C84A;color:#141E56}.w3{background:#DDE1F2;color:#141E56}
+.mw-r em.ok{color:#17703F;font-weight:700}:root[data-theme="dark"] .mw-r em.ok{color:#5FD39B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mw-r em.ok{color:#5FD39B}}
+@media(max-width:820px){.mplan{grid-template-columns:1fr;gap:16px;border-top:0;border-right:3px solid var(--gold)}.mplan li{padding:0 16px 0 0}.mgrid{grid-template-columns:1fr;gap:26px}}
+@media(max-width:480px){.mw-r{grid-template-columns:80px 1fr}.mw-r em{grid-column:2}}
 </style>
 </head>
 <body>
@@ -427,11 +437,11 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
     <h2 class="h2">خمس خطوات، وكل وحدة تقربك من نظام يحمي كاشك</h2>
     <p class="lead">ابدأ من الخطوة اللي تناسب وضعك. ما تحتاج تمر عليها كلها.</p>
     <div class="steps">
-      <div class="step"><h3>افحص</h3><p>14 سؤال تعطيك صورة عن صحة كاشك.</p><span class="price-tag free">مجاني</span></div>
+      <div class="step"><h3>افحص</h3><p>16 سؤال تعطيك صورة عن صحة كاشك.</p><span class="price-tag free">مجاني</span></div>
       <div class="step"><h3>اقرأ</h3><p>كتابان عمليان بحالات حقيقية وأرقام.</p><span class="price-tag">من 25 د.ك</span></div>
       <div class="step"><h3>تعلّم</h3><p>دورة إدارة الأزمات المالية على منصة تدرب.</p><span class="price-tag">على تدرب</span></div>
       <div class="step"><h3>استشر</h3><p>ساعة تحدد وضعك والخطوة الجاية.</p><span class="price-tag">ساعة معاي</span></div>
-      <div class="step"><h3>اشتغل معاي</h3><p>باقات شهرية أو مدير تنفيذي عن بُعد.</p><span class="price-tag">حسب احتياجك</span></div>
+      <div class="step"><h3>اشتغل معاي</h3><p>باقات شهرية، أو مدير تنفيذي بدوام جزئي بخطة 12 أسبوع.</p><span class="price-tag">حسب احتياجك</span></div>
     </div>
   </div>
 </section>
@@ -565,6 +575,35 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
   </div>
 </section>
 
+<!-- METHOD -->
+<section id="method" class="band">
+  <div class="wrap">
+    <div class="eyebrow">مدير تنفيذي بدوام جزئي</div>
+    <h2 class="h2">شنو يصير بعد ما توقع؟ خطة 12 أسبوع، وكل مهمة لها اسم وموعد</h2>
+    <p class="lead">ما نسلمك تقرير ونمشي. نشتغل معاك ومع فريقك أسبوع بأسبوع، وتعرف بأي لحظة وين وصلنا.</p>
+    <ol class="mplan">
+      <li><span>الشهر 1</span><h3>نسيطر على الكاش</h3><p>أرقامك الحقيقية، نقطة التعادل، ورزنامة كاش لـ 13 أسبوع.</p></li>
+      <li><span>الشهر 2</span><h3>نرفع الربح</h3><p>إعادة التسعير، استهداف العملاء المناسبين، وهدف أسبوعي لكل موظف.</p></li>
+      <li><span>الشهر 3</span><h3>نبني النظام</h3><p>نأتمت الشغل المتكرر، ونراجع العقود مع محامي خارجي، ونسلمك تقرير ختامي.</p></li>
+    </ol>
+    <div class="mgrid">
+      <div class="card mweek" role="img" aria-label="مثال على مهام أسبوع واحد: لكل مهمة مسؤول وحالة">
+        <div class="mw-h"><b>الأسبوع 5 من 12</b><span>مثال توضيحي</span></div>
+        <div class="mw-r"><span class="w1">علينا</span><p>إعادة التسعير على التكلفة الحقيقية</p><em class="ok">تمت</em></div>
+        <div class="mw-r"><span class="w2">عليك</span><p>اعتماد الأسعار الجديدة وتاريخ تطبيقها</p><em>هذا الأسبوع</em></div>
+        <div class="mw-r"><span class="w3">على فريقك</span><p>تسجيل المبيعات كل يوم</p><em>هذا الأسبوع</em></div>
+      </div>
+      <div>
+        <h3 class="mh">بعد كل اجتماع يوصلك محضر</h3>
+        <p>فيه اللي علينا، واللي عليك، واللي على فريقك، وموعد كل مهمة. وإذا تأجل شي، ينكتب السبب والموعد الجديد.</p>
+        <h3 class="mh">شنو تغطي الخطة</h3>
+        <p>الكاش والمالية، التسعير، التسويق واستهداف العملاء، الإدارة وتوزيع الأدوار، الأتمتة، والأمور القانونية مع محامي خارجي. التشخيص يحدد شنو يحتاج بزنسك منها وبأي ترتيب.</p>
+        <a class="btn btn-navy" data-wa="أبي أعرف عن خطة التنفيذ 3 شهور (مدير تنفيذي بدوام جزئي)" href="https://wa.me/96597778404">اسأل عن خطة التنفيذ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- COURSE + PACKAGES -->
 <section id="more">
   <div class="wrap two">
@@ -578,7 +617,7 @@ blockquote{font-family:var(--f-display);font-size:1.5rem;color:#fff;border-right
       <div class="eyebrow">للشركات</div>
       <h3 style="font-size:1.3rem;margin-bottom:8px">شغل مستمر معاي</h3>
       <div class="tier"><span>باقات الاستشارات الشهرية</span><b>3 مستويات</b></div>
-      <div class="tier"><span>مدير تنفيذي عن بُعد</span><b>4 · 8 · 12 جلسة</b></div>
+      <div class="tier"><span>مدير تنفيذي بدوام جزئي</span><b>4 · 8 · 12 جلسة</b></div>
       <div class="tier"><span>دراسات الجدوى وإعادة هيكلة الكاش</span><b>حسب المشروع</b></div>
       <p class="note" style="margin:10px 0 14px">تُحدد الباقة المناسبة بعد الاستشارة، ورسومها تُخصم من الباقة.</p>
       <a class="btn btn-navy btn-block" data-wa="أبي أعرف تفاصيل باقات الشركات" href="https://wa.me/96597778404">اسأل عن الباقات</a>
